@@ -27,7 +27,6 @@ flow_coverage/
 
 # Xcode
 #
-.vscode
 build/
 *.pbxuser
 !default.pbxuser
@@ -99,3 +98,4 @@ src/util/bridge/injectThisInWebView.js
 /ios/edge-core/
 
 *.swp
+config.bat
